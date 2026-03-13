@@ -1,16 +1,21 @@
-
-/*Custom Fonts*/
-#medievalsharp-regular {
-  font-family: "MedievalSharp", cursive;
-  font-weight: 400;
-  font-style: normal;
-}
-
-#fredericka-the-great-regular {
+@import url(https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Fredericka+the+Great&family=Libertinus+Serif+Display&family=MedievalSharp&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap);
+h1 {
+  /*FONT*/
   font-family: "Fredericka the Great", serif;
   font-weight: 400;
   font-style: normal;
 }
+
+h3 {
+    font-family: "MedievalSharp", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+/*Custom Fonts*/
+
+
 
 #custom-body-text, p {
   font-family: "Caveat", cursive;
@@ -36,9 +41,10 @@
   
 }
 
-html, body {
-  height: 100%;
+body {
+  height: 100vh;
   margin: 0;
+  padding: 0;
   overflow: auto;
 }
 
@@ -261,6 +267,11 @@ p {
 
 .nav-link {
   text-decoration: none;
+
+  /*FONT*/
+  font-family: "Fredericka the Great", serif;
+  font-weight: 400;
+  font-style: normal;
 }
 
 .contact-me a {
