@@ -116,6 +116,36 @@ section {
   border-radius: 20%;
 }
 
+table {
+  width: 20%;
+  margin: auto;
+  border:#221811  2px solid;
+  
+}
+
+.prices table th, .prices table td {
+  border: #221811 2px solid;
+  padding: 10px;
+  text-align: center;
+}
+table td {
+    font-family: "Caveat", cursive;
+    font-weight: 400;
+    font-size: 1.2em;
+}
+table th {
+    font-family: "Fredericka the Great", serif;
+    font-weight: 400;
+    font-size: 1.5em;
+}
+
+.price-tables {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap; /* allows wrapping on smaller screens */
+}
+
 
 /*Photo Gallery JavaScript*/
 
