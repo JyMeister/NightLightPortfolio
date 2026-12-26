@@ -203,9 +203,10 @@ p {
 }
 
 
-.nav #nav-img-bee {
+#nav-img-bee {
   width: 150%;
-  
+  position: fixed;
+ 
 }
 
 #android-comm {

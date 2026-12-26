@@ -13,6 +13,8 @@ h3 {
 }
 
 
+
+
 /*Custom Fonts*/
 
 
@@ -22,6 +24,7 @@ h3 {
   font-optical-sizing: auto;
   font-weight: 400;
   font-style: normal;
+  font-size: 1.2em;
 }
 /*--end--*/
 
@@ -32,6 +35,7 @@ h3 {
 --primary-text: #eadad6;
 --line-color: #221811;
 --radial-gradient: radial-gradient(circle, rgba(0, 0, 0, 0.6) 0%, rgba(0,0,0,0) 70%); 
+--linear-gradient: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0) 75%);
 }
 /*--end--*/
 
@@ -41,8 +45,11 @@ h3 {
   color: var(--primary-text);
 }
 
-main {
+main, footer {
   text-align: center;
+  width: 80%;
+  margin-left: 200px;
+
 }
 
 body {
@@ -50,6 +57,7 @@ body {
   margin: 0;
   padding: 0;
   overflow: auto;
+
 }
 
 /* Main Body Content */
@@ -62,6 +70,7 @@ body {
   background-attachment: fixed;
 }
 
+
 body::before {
   content: "";
   position: fixed;
@@ -71,9 +80,11 @@ body::before {
 }
 
 #nav-img-bee {
-  position: relative;
+  position: fixed;
   animation: buzz 1.5s ease-in-out infinite;
-  width: 10%;
+  width: 20%;
+  top: 140px;
+  left: 10px;
 }
 @keyframes buzz {
   0%   { transform: translate(0, 0); }
@@ -83,9 +94,35 @@ body::before {
   100% { transform: translate(0, 0); }
 }
 
+/* Navigation Area */
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 170px;
+  height: 100%;
+  padding: -5px 0;
+  background: var(--linear-gradient);
+  margin: 0;
+  text-decoration: none;
+}
+
+nav li {
+  list-style-type: none;
+  
+}
+
 #sona-gif {
   width: 500px;
   height: auto; 
+}
+
+header {
+  padding: 20px;
+  margin: 20px;
+  border-radius: 10px;
+  background-color: var(--primary-bg-accent);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
 
 section {
@@ -117,7 +154,7 @@ section {
 }
 
 table {
-  width: 20%;
+  width: 30%;
   margin: auto;
   border:#221811  2px solid;
   
@@ -131,12 +168,12 @@ table {
 table td {
     font-family: "Caveat", cursive;
     font-weight: 400;
-    font-size: 1.2em;
+    font-size: 1.3em;
 }
 table th {
     font-family: "Fredericka the Great", serif;
     font-weight: 400;
-    font-size: 1.5em;
+    font-size: 1.4em;
 }
 
 .price-tables {
@@ -145,6 +182,15 @@ table th {
   gap: 20px;
   flex-wrap: wrap; /* allows wrapping on smaller screens */
 }
+
+.prices table td p {
+    margin: 0; /* removes default margin */
+    font-family: "Caveat", cursive;
+    font-weight: 400;
+    font-size: .5em;
+}
+
+
 
 
 /*Photo Gallery JavaScript*/
