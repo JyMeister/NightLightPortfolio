@@ -73,6 +73,7 @@ body::before {
 #nav-img-bee {
   position: relative;
   animation: buzz 1.5s ease-in-out infinite;
+  width: 10%;
 }
 @keyframes buzz {
   0%   { transform: translate(0, 0); }
@@ -109,6 +110,12 @@ section {
   height: auto;
 }
 
+#img-prices-1, #img-prices-2 {
+  padding: 10px;
+  width: 30%;
+  border-radius: 20%;
+}
+
 
 /*Photo Gallery JavaScript*/
 
@@ -123,5 +130,5 @@ section {
     transition: transform 0.5s ease;
   }
   .slides img {
-    width: 100%;        /* each image fills the slider width */
+    width: 30%;        /* each image fills the slider width */
   }
